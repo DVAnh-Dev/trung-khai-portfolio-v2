@@ -1,0 +1,158 @@
+{
+  "en": {
+    "nav": {
+      "services": "Services",
+      "skills": "Skills",
+      "projects": "Projects",
+      "experience": "Experience",
+      "workflow": "Workflow",
+      "contact": "Contact"
+    },
+    "hero": {
+      "name": "Trung Khải",
+      "role": "Marketing & AI Automation Expert",
+      "cta_primary": "Book a Consultation",
+      "cta_secondary": "View My Work"
+    },
+    "stats": [
+      { "value": "7+", "label": "Years Experience" },
+      { "value": "20+", "label": "Clients" },
+      { "value": "250+", "label": "Students" },
+      { "value": "12+", "label": "Successful Projects" }
+    ],
+    "services": {
+      "title": "Expertise",
+      "marketing_title": "Marketing",
+      "marketing_desc": "Strategic growth through content and community.",
+      "marketing_items": [
+        "Social Content Strategy",
+        "SEO Optimization",
+        "Community Building"
+      ],
+      "ai_title": "AI & Automation",
+      "ai_desc": "Streamlining operations with intelligent systems.",
+      "ai_items": [
+        "Applied AI Solutions",
+        "Make/n8n Workflows",
+        "Automated Systems"
+      ]
+    },
+    "skills": {
+      "title": "Tech Stack & Skills"
+    },
+    "projects": {
+      "title": "Selected Projects",
+      "view_case_study": "View Detail"
+    },
+    "experience": {
+      "title": "Experience"
+    },
+    "workflow": {
+      "title": "My Workflow",
+      "steps": [
+        {
+          "title": "Discovery",
+          "desc": "Understanding your business goals and bottlenecks."
+        },
+        {
+          "title": "Strategy",
+          "desc": "Designing a tailored roadmap for growth and automation."
+        },
+        {
+          "title": "Implementation",
+          "desc": "Building and integrating the systems."
+        },
+        {
+          "title": "Optimization",
+          "desc": "Refining performance based on data."
+        }
+      ]
+    },
+    "contact_cta": {
+      "title": "Ready to elevate your business?",
+      "desc": "Let's discuss how we can use AI and strategic marketing to drive growth.",
+      "button": "Get in Touch"
+    },
+    "footer": {
+      "copyright": "© 2026 Trung Khải. All rights reserved."
+    }
+  },
+  "vi": {
+    "nav": {
+      "services": "Dịch vụ",
+      "skills": "Kỹ năng",
+      "projects": "Dự án",
+      "experience": "Kinh nghiệm",
+      "workflow": "Quy trình",
+      "contact": "Liên hệ"
+    },
+    "hero": {
+      "name": "Trung Khải",
+      "role": "Chuyên gia Marketing & Tự động hóa AI",
+      "cta_primary": "Đặt lịch tư vấn",
+      "cta_secondary": "Xem dự án"
+    },
+    "stats": [
+      { "value": "7+", "label": "Năm Kinh Nghiệm" },
+      { "value": "20+", "label": "Khách Hàng Đồng Hành" },
+      { "value": "250+", "label": "Học Viên Theo Học" },
+      { "value": "12+", "label": "Dự Án Thành Công" }
+    ],
+    "services": {
+      "title": "Chuyên môn",
+      "marketing_title": "Marketing",
+      "marketing_desc": "Tăng trưởng chiến lược thông qua nội dung và cộng đồng.",
+      "marketing_items": [
+        "Chiến lược nội dung xã hội",
+        "Tối ưu hóa SEO",
+        "Xây dựng cộng đồng"
+      ],
+      "ai_title": "AI & Tự động hóa",
+      "ai_desc": "Tối ưu hóa vận hành với các hệ thống thông minh.",
+      "ai_items": [
+        "Giải pháp AI ứng dụng",
+        "Quy trình Make/n8n",
+        "Hệ thống tự động"
+      ]
+    },
+    "skills": {
+      "title": "Công nghệ & Kỹ năng"
+    },
+    "projects": {
+      "title": "Dự án tiêu biểu",
+      "view_case_study": "Xem chi tiết"
+    },
+    "experience": {
+      "title": "Kinh nghiệm"
+    },
+    "workflow": {
+      "title": "Quy trình làm việc",
+      "steps": [
+        {
+          "title": "Khám phá",
+          "desc": "Thấu hiểu mục tiêu kinh doanh và điểm nghẽn của bạn."
+        },
+        {
+          "title": "Chiến lược",
+          "desc": "Thiết kế lộ trình tăng trưởng và tự động hóa tùy chỉnh."
+        },
+        {
+          "title": "Triển khai",
+          "desc": "Xây dựng và tích hợp các hệ thống."
+        },
+        {
+          "title": "Tối ưu hóa",
+          "desc": "Tinh chỉnh hiệu suất dựa trên dữ liệu thực tế."
+        }
+      ]
+    },
+    "contact_cta": {
+      "title": "Sẵn sàng để bùng nổ doanh thu?",
+      "desc": "Hãy thảo luận về cách chúng ta có thể sử dụng AI và chiến lược marketing để thúc đẩy tăng trưởng.",
+      "button": "Liên hệ ngay"
+    },
+    "footer": {
+      "copyright": "© 2026 Trung Khải. Bảo lưu mọi quyền."
+    }
+  }
+}

@@ -1,0 +1,62 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+
+@variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-serif: "Lora", serif;
+  --color-bronze: #B8860B;
+  --color-moss: #5F7F6A;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply antialiased;
+  }
+}
+
+@layer utilities {
+  .serif-font {
+    font-family: var(--font-serif);
+  }
+  
+  .glass-nav {
+    @apply backdrop-blur-[20px] border-b border-white/5 transition-colors duration-500;
+    background: rgba(10, 10, 10, 0.85);
+  }
+  
+  .dark .glass-nav {
+    background: rgba(10, 10, 10, 0.85);
+    border-color: rgba(255, 255, 255, 0.05);
+  }
+
+  .light .glass-nav {
+    background: rgba(249, 249, 251, 0.85);
+    border-color: rgba(0, 0, 0, 0.05);
+  }
+
+  .dot-grid {
+    background-image: radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 0);
+    background-size: 32px 32px;
+  }
+
+  .light .dot-grid {
+    background-image: radial-gradient(rgba(0, 0, 0, 0.05) 1px, transparent 0);
+  }
+
+  .title-gradient {
+    background: linear-gradient(to bottom right, #FFFFFF 30%, #D4AF37 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .light .title-gradient {
+    background: linear-gradient(to bottom right, #111111 30%, #B8860B 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+}
