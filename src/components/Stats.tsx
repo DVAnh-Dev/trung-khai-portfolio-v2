@@ -6,7 +6,7 @@ const Stats = () => {
   const { t } = useLanguage();
 
   return (
-    <section className="py-12 bg-[#F3F4F6] dark:bg-[#111111] border-y border-black/5 dark:border-white/5 transition-colors duration-300">
+    <section className="py-10 border-b border-black/5 dark:border-white/5 transition-colors duration-300">
       <div className="max-w-7xl mx-auto px-6 md:px-12">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-0">
           {t.stats.map((stat: any, index: number) => (
@@ -23,7 +23,7 @@ const Stats = () => {
               <span className="text-4xl md:text-5xl font-bold text-[#111111] dark:text-[#DEDEDE] mb-2 font-mono">
                 {stat.value}
               </span>
-              <span className="text-xs md:text-sm font-bold uppercase tracking-widest text-[#666666] dark:text-[#808080]">
+              <span className="text-xs md:text-sm font-medium uppercase tracking-widest text-[#666666] dark:text-[#808080]">
                 {stat.label}
               </span>
             </motion.div>
